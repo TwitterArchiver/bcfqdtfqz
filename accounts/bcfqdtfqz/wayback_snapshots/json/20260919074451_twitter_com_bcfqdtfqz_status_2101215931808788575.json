@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "conversation_id": "2091437628596068704",
+    "created_at": "2026-09-19T07:44:51.000Z",
+    "display_text_range": [
+      8,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-19T08:44:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2101215931808788575"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1365107025772875778",
+          "start": 0,
+          "username": "GuHype"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2101215931808788575",
+    "in_reply_to_user_id": "1365107025772875778",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2091437628596068704",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GuHype 太慢了，快些这个月就能看到102$了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 510,
+        "media_key": "3_2091435790429773824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HQZFxT8a4AA0GF9.jpg",
+        "width": 956
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "conversation_id": "2091437628596068704",
+        "created_at": "2026-09-19T07:44:51.000Z",
+        "display_text_range": [
+          8,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-19T08:44:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2101215931808788575"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1365107025772875778",
+              "start": 0,
+              "username": "GuHype"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101215931808788575",
+        "in_reply_to_user_id": "1365107025772875778",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2091437628596068704",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GuHype 太慢了，快些这个月就能看到102$了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2091435790429773824"
+          ]
+        },
+        "author_id": "1365107025772875778",
+        "conversation_id": "2091437628596068704",
+        "created_at": "2026-08-23T08:09:22.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-23T09:09:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2091437628596068704"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KKxSJJa0Uu",
+              "end": 125,
+              "expanded_url": "https://x.com/GuHype/status/2091437628596068704/photo/1",
+              "media_key": "3_2091435790429773824",
+              "start": 102,
+              "url": "https://t.co/KKxSJJa0Uu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2091437628596068704",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2091435790429773824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "app.derive.xyz/?ref=guhe",
+                "end": 202,
+                "expanded_url": "https://app.derive.xyz?ref=guhe",
+                "start": 179,
+                "url": "https://t.co/aXEyYBD80J"
+              }
+            ]
+          },
+          "text": "期权市场对 hyperliquid:native 的预期，依我看还是便宜，如果你觉得现货本金少，合约容易爆，可以试着买点call\n\n9月25日：$87\n年底12月25日：$96\n明年3月26日：$102\n\nhype是天然适合买call的，因为期权市场的做市商只是在按iv股价，他们忽视了回购的时间跨度对价格的剧烈影响，在他们反应过来之前，从他们兜里掏钱。\n\nhttps://t.co/aXEyYBD80J"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 24928,
+          "like_count": 119,
+          "quote_count": 0,
+          "reply_count": 29,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "期权市场对 hyperliquid:native 的预期，依我看还是便宜，如果你觉得现货本金少，合约容易爆，可以试着买点call\n\n9月25日：$87\n年底12月25日：$96\n明年3月26日：$102 https://t.co/KKxSJJa0Uu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 114,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 91,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2101215931808788575",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2070606905777737839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2112,
+          "following_count": 1458,
+          "like_count": 545,
+          "listed_count": 4,
+          "media_count": 928,
+          "tweet_count": 4263
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2008452174083485698/WaDlss-k_bigger.jpg",
+          "description": "KITE AI",
+          "url": "https://twitter.com/GoKiteAI",
+          "user_id": [
+            "1841881477371592704"
+          ]
+        },
+        "created_at": "2021-02-26T01:12:52.000Z",
+        "description": "Hypurr#4368🐱https://t.co/cFlU3njks3 \n15%boost https://t.co/bbYkPc0mzp\n用 #Binance 交易🔗 https://t.co/NHehktZlYL",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 72,
+                "tag": "Binance"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "app.hyperliquid.xyz/join/ZKSGU",
+                "end": 35,
+                "expanded_url": "http://app.hyperliquid.xyz/join/ZKSGU",
+                "start": 12,
+                "url": "https://t.co/cFlU3njks3"
+              },
+              {
+                "display_url": "omni.variational.io/?ref=OMNIGUHE",
+                "end": 69,
+                "expanded_url": "https://omni.variational.io/?ref=OMNIGUHE",
+                "start": 46,
+                "url": "https://t.co/bbYkPc0mzp"
+              },
+              {
+                "display_url": "binance.com/join?ref=FO3QE…",
+                "end": 108,
+                "expanded_url": "https://www.binance.com/join?ref=FO3QE2XB",
+                "start": 85,
+                "url": "https://t.co/NHehktZlYL"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ZKSgu",
+                "end": 23,
+                "expanded_url": "https://t.me/ZKSgu",
+                "start": 0,
+                "url": "https://t.co/T9QomIGG80"
+              }
+            ]
+          }
+        },
+        "id": "1365107025772875778",
+        "is_identity_verified": true,
+        "location": " 定投HYPE+重仓Variational",
+        "most_recent_tweet_id": "2101211941935218792",
+        "name": "孤鹤.hl",
+        "pinned_tweet_id": "1944265535493222826",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1365107025772875778/1786971219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972556108431839232/c5i19yv8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39887,
+          "following_count": 888,
+          "like_count": 229201,
+          "listed_count": 881,
+          "media_count": 1600,
+          "tweet_count": 41359
+        },
+        "url": "https://t.co/T9QomIGG80",
+        "username": "GuHype",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

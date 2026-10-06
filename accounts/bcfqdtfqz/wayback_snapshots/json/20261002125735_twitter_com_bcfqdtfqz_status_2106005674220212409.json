@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2105981427200499904",
+    "created_at": "2026-10-02T12:57:35.000Z",
+    "display_text_range": [
+      13,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T13:57:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106005674220212409"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1507631541303713793",
+          "start": 0,
+          "username": "xiaomustock"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106005674220212409",
+    "in_reply_to_user_id": "1507631541303713793",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105981427200499904",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "verified",
+    "text": "@xiaomustock 但是拖累马斯克的不是卫星技术，是grok"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1367,
+        "media_key": "3_2105981414898589697",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTny8Fqa4AEZnqF.jpg",
+        "width": 1320
+      },
+      {
+        "height": 1267,
+        "media_key": "3_2105981414911209472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTny8FtbcAAgsDA.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2105981427200499904",
+        "created_at": "2026-10-02T12:57:35.000Z",
+        "display_text_range": [
+          13,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T13:57:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106005674220212409"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1507631541303713793",
+              "start": 0,
+              "username": "xiaomustock"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106005674220212409",
+        "in_reply_to_user_id": "1507631541303713793",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105981427200499904",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "verified",
+        "text": "@xiaomustock 但是拖累马斯克的不是卫星技术，是grok"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105981414898589697",
+            "3_2105981414911209472"
+          ]
+        },
+        "author_id": "1507631541303713793",
+        "conversation_id": "2105981427200499904",
+        "created_at": "2026-10-02T11:21:14.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T12:21:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105981427200499904"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 31,
+              "start": 26,
+              "tag": "SPCX"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cL7w8OgHTh",
+              "end": 82,
+              "expanded_url": "https://x.com/xiaomustock/status/2105981427200499904/photo/1",
+              "media_key": "3_2105981414898589697",
+              "start": 59,
+              "url": "https://t.co/cL7w8OgHTh"
+            },
+            {
+              "display_url": "pic.x.com/cL7w8OgHTh",
+              "end": 82,
+              "expanded_url": "https://x.com/xiaomustock/status/2105981427200499904/photo/1",
+              "media_key": "3_2105981414911209472",
+              "start": 59,
+              "url": "https://t.co/cL7w8OgHTh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105981427200499904",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105981414898589697"
+          },
+          {
+            "media_key": "3_2105981414911209472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 31841,
+          "like_count": 93,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 2
+        },
+        "reply_settings": "verified",
+        "text": "如果谷歌的算力卫星成功，成本和收益可视化，马斯克的 $SPCX 股价的未来预期就会爆炸。\n这颗算力卫星非常值得关注。 https://t.co/cL7w8OgHTh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 114,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 91,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2106005674220212409",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2070606905777737839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2101,
+          "following_count": 1444,
+          "like_count": 557,
+          "listed_count": 5,
+          "media_count": 936,
+          "tweet_count": 4390
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-26T08:12:38.000Z",
+        "description": "一个自由的AI股票大宗期权纯二级韭菜交易员 -所有内容不构成任何投资建议-不会参与接受任何推广和广告-不会私聊任何人不碰任何人资金-任何借我名义私聊或者推广或者收费或其他地方假借助理顾问也都是诈骗，谨防上当。 推特只用作自身投资笔记，悉知。",
+        "id": "1507631541303713793",
+        "is_identity_verified": false,
+        "location": "萨尔瓦多",
+        "most_recent_tweet_id": "2105981427200499904",
+        "name": "川沐｜Trumoo🐮",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1507631541303713793/1736677111",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1595742328450211840/oO6w9IYm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 282488,
+          "following_count": 542,
+          "like_count": 7428,
+          "listed_count": 4865,
+          "media_count": 5758,
+          "tweet_count": 13141
+        },
+        "url": "",
+        "username": "xiaomustock",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

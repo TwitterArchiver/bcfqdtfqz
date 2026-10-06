@@ -1,0 +1,470 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596161376261",
+          "name": "Dining"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597105164288",
+          "name": "Casual - Dining"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "Sushiro (スシロー)",
+          "id": "1037040836716843008",
+          "name": "Sushiro"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Sushi",
+          "id": "825054873343234048",
+          "name": "Sushi"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1400493319017222145",
+          "name": "Chain restaurants"
+        }
+      }
+    ],
+    "conversation_id": "2104949325516484925",
+    "created_at": "2026-09-30T05:52:36.000Z",
+    "display_text_range": [
+      17,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T06:52:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105173947826450720"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2673761042",
+          "start": 0,
+          "username": "akindosushiroco"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105173947826450720",
+    "in_reply_to_user_id": "2673761042",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104949325516484925",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@akindosushiroco 列入想吃名单"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596161376261",
+              "name": "Dining"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105164288",
+              "name": "Casual - Dining"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Sushiro (スシロー)",
+              "id": "1037040836716843008",
+              "name": "Sushiro"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sushi",
+              "id": "825054873343234048",
+              "name": "Sushi"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1400493319017222145",
+              "name": "Chain restaurants"
+            }
+          }
+        ],
+        "conversation_id": "2104949325516484925",
+        "created_at": "2026-09-30T05:52:36.000Z",
+        "display_text_range": [
+          17,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T06:52:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105173947826450720"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2673761042",
+              "start": 0,
+              "username": "akindosushiroco"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105173947826450720",
+        "in_reply_to_user_id": "2673761042",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104949325516484925",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@akindosushiroco 列入想吃名单"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2673761042",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Ryusei Yokohama (横浜流星)",
+              "id": "1042806832635342848",
+              "name": "Ryusei Yokohama"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596161376261",
+              "name": "Dining"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105164288",
+              "name": "Casual - Dining"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Sushiro (スシロー)",
+              "id": "1037040836716843008",
+              "name": "Sushiro"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "description": "Ryusei Yokohama (横浜流星)",
+              "id": "1042806832635342848",
+              "name": "Ryusei Yokohama"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sushi",
+              "id": "825054873343234048",
+              "name": "Sushi"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Ryusei Yokohama (横浜流星)",
+              "id": "1042806832635342848",
+              "name": "Ryusei Yokohama"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303714559518150656",
+              "name": "Japanese actors"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390771701223284737",
+              "name": "Commercials"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1400493319017222145",
+              "name": "Chain restaurants"
+            }
+          }
+        ],
+        "conversation_id": "2104949325516484925",
+        "created_at": "2026-09-29T15:00:01.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T16:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104949325516484925"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2104949325516484925",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1232,
+          "impression_count": 40080505,
+          "like_count": 20646,
+          "quote_count": 128,
+          "reply_count": 135,
+          "retweet_count": 2041
+        },
+        "reply_settings": "everyone",
+        "text": "／\n今日も、スシろー！\n＼\n\nスシロー新CMに横浜流星さんが初登場✨🍣\nメニューを選ぶ横浜さんの、思わず目を輝かせる表情に注目👀\n\nスシローはこれからも「本格的なネタ」「うまいネタ」をお届けします🍣\n\n横浜さんが次はどんな姿を見せてくれるのか…✨\n今後の展開もお楽しみにっ！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 114,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 91,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2105173947826450720",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2070606905777737839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2100,
+          "following_count": 1447,
+          "like_count": 552,
+          "listed_count": 5,
+          "media_count": 935,
+          "tweet_count": 4355
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-07-23T13:03:09.000Z",
+        "description": "株式会社あきんどスシローの公式アカウントです🍣「うまいすしを、腹一杯。うまいすしで、心も一杯。」をモットーに、スシローの最新情報をお届けします！※原則として問い合わせに対する返信は行っておりませんので、予めご了承ください。 ⚠弊社のなりすましアカウントにご注意ください⚠",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "akindo-sushiro.co.jp",
+                "end": 23,
+                "expanded_url": "http://www.akindo-sushiro.co.jp/",
+                "start": 0,
+                "url": "https://t.co/IA03lGEjBI"
+              }
+            ]
+          }
+        },
+        "id": "2673761042",
+        "is_identity_verified": false,
+        "location": "日本 大阪",
+        "most_recent_tweet_id": "2105116000710750446",
+        "name": "スシロー",
+        "pinned_tweet_id": "2105055023919161627",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2673761042/1788404356",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069596822948233216/VuvN7luv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2658523,
+          "following_count": 119,
+          "like_count": 13569,
+          "listed_count": 3576,
+          "media_count": 336075,
+          "tweet_count": 451861
+        },
+        "url": "https://t.co/IA03lGEjBI",
+        "username": "akindosushiroco",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

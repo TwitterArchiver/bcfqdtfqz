@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "conversation_id": "2100915853009318296",
+    "created_at": "2026-09-19T12:23:16.000Z",
+    "display_text_range": [
+      10,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-19T13:23:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2101285997619155062"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "944703434992771072",
+          "start": 0,
+          "username": "Showy005"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2101285997619155062",
+    "in_reply_to_user_id": "944703434992771072",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100915853009318296",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Showy005 海外kyc就能什么年龄都能k吗？动动脑子"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2100915847242072065",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSfz1PnaQAEcdda.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2100915847204343808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSfz1PeakAAgpMW.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2100915847200157696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSfz1PdasAAI8yd.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2100915847208599553",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSfz1PfbgAEWfsY.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "conversation_id": "2100915853009318296",
+        "created_at": "2026-09-19T12:23:16.000Z",
+        "display_text_range": [
+          10,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-19T13:23:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2101285997619155062"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "944703434992771072",
+              "start": 0,
+              "username": "Showy005"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101285997619155062",
+        "in_reply_to_user_id": "944703434992771072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100915853009318296",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Showy005 海外kyc就能什么年龄都能k吗？动动脑子"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100915847242072065",
+            "3_2100915847204343808",
+            "3_2100915847200157696",
+            "3_2100915847208599553"
+          ]
+        },
+        "author_id": "944703434992771072",
+        "conversation_id": "2100915853009318296",
+        "created_at": "2026-09-18T11:52:27.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-18T12:52:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100915853009318296"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kpfIPnhA4E",
+              "end": 163,
+              "expanded_url": "https://x.com/Showy005/status/2100915853009318296/photo/1",
+              "media_key": "3_2100915847242072065",
+              "start": 140,
+              "url": "https://t.co/kpfIPnhA4E"
+            },
+            {
+              "display_url": "pic.x.com/kpfIPnhA4E",
+              "end": 163,
+              "expanded_url": "https://x.com/Showy005/status/2100915853009318296/photo/1",
+              "media_key": "3_2100915847204343808",
+              "start": 140,
+              "url": "https://t.co/kpfIPnhA4E"
+            },
+            {
+              "display_url": "pic.x.com/kpfIPnhA4E",
+              "end": 163,
+              "expanded_url": "https://x.com/Showy005/status/2100915853009318296/photo/1",
+              "media_key": "3_2100915847200157696",
+              "start": 140,
+              "url": "https://t.co/kpfIPnhA4E"
+            },
+            {
+              "display_url": "pic.x.com/kpfIPnhA4E",
+              "end": 163,
+              "expanded_url": "https://x.com/Showy005/status/2100915853009318296/photo/1",
+              "media_key": "3_2100915847208599553",
+              "start": 140,
+              "url": "https://t.co/kpfIPnhA4E"
+            },
+            {
+              "display_url": "x.com/blonskr/status…",
+              "end": 187,
+              "expanded_url": "https://twitter.com/blonskr/status/2060689603049484362",
+              "start": 164,
+              "url": "https://t.co/pzKeSC2g8K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100915853009318296",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2100915847242072065"
+          },
+          {
+            "media_key": "3_2100915847204343808"
+          },
+          {
+            "media_key": "3_2100915847200157696"
+          },
+          {
+            "media_key": "3_2100915847208599553"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 149,
+          "impression_count": 166194,
+          "like_count": 269,
+          "quote_count": 7,
+          "reply_count": 121,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2060689603049484362",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我才发现这个小伙子才上初二！卧槽，真的是天才人生。我当时和他互动没留意到他年纪这么小😂。\n\n他在 TON 最火热的时候应该是六年级初一做了十几个项目，给币安引流超过几万人，现在搞了个挖矿项目，市值一千多万美金！\n\n太牛了这个小孩，只能说是天才了，没有别的评价方式了！受哥哥一拜！ https://t.co/kpfIPnhA4E https://t.co/pzKeSC2g8K"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 114,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 91,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2101285997619155062",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2070606905777737839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2113,
+          "following_count": 1459,
+          "like_count": 546,
+          "listed_count": 4,
+          "media_count": 928,
+          "tweet_count": 4277
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-12-23T22:57:05.000Z",
+        "description": "@Conso_tg Co-founder & COO，TON增长实验室发起人，曾操盘百万社群 & 千万用户级Web3项目，下载 Conso App 进扫链群一起抓金狗。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 9,
+                "start": 0,
+                "username": "Conso_tg"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "conso.tg/c/george",
+                "end": 23,
+                "expanded_url": "http://conso.tg/c/george",
+                "start": 0,
+                "url": "https://t.co/Bxwr7uFrOS"
+              }
+            ]
+          }
+        },
+        "id": "944703434992771072",
+        "is_identity_verified": false,
+        "location": "打狗群👉",
+        "most_recent_tweet_id": "2101285797047791834",
+        "name": "George.TON",
+        "pinned_tweet_id": "2036604889481326807",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/944703434992771072/1767167631",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024846651345829888/B3UBKiNA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26074,
+          "following_count": 3362,
+          "like_count": 32692,
+          "listed_count": 139,
+          "media_count": 1675,
+          "tweet_count": 26184
+        },
+        "url": "https://t.co/Bxwr7uFrOS",
+        "username": "Showy005",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

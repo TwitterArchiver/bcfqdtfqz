@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "conversation_id": "2106637293234876500",
+    "created_at": "2026-10-04T09:06:23.000Z",
+    "display_text_range": [
+      8,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T10:06:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106672268692918585"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "4848269835",
+          "start": 0,
+          "username": "_FORAB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106672268692918585",
+    "in_reply_to_user_id": "4848269835",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106637293234876500",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_FORAB 我在宿舍打以撒belike："
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2106634452382490624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxE333boAAFs1H.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2106634615880597505",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxFBY8awAEHwgF.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2106634654677934080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxFDpebIAAbvSZ.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2106634979061227520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxFWh5bYAAdjZ2.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "conversation_id": "2106637293234876500",
+        "created_at": "2026-10-04T09:06:23.000Z",
+        "display_text_range": [
+          8,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T10:06:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106672268692918585"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "4848269835",
+              "start": 0,
+              "username": "_FORAB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106672268692918585",
+        "in_reply_to_user_id": "4848269835",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106637293234876500",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_FORAB 我在宿舍打以撒belike："
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106634452382490624",
+            "3_2106634615880597505",
+            "3_2106634654677934080",
+            "3_2106634979061227520"
+          ]
+        },
+        "author_id": "4848269835",
+        "conversation_id": "2106637293234876500",
+        "created_at": "2026-10-04T06:47:24.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T07:47:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106637293234876500"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XLzWFVGoHS",
+              "end": 137,
+              "expanded_url": "https://x.com/_FORAB/status/2106637293234876500/photo/1",
+              "media_key": "3_2106634452382490624",
+              "start": 114,
+              "url": "https://t.co/XLzWFVGoHS"
+            },
+            {
+              "display_url": "pic.x.com/XLzWFVGoHS",
+              "end": 137,
+              "expanded_url": "https://x.com/_FORAB/status/2106637293234876500/photo/1",
+              "media_key": "3_2106634615880597505",
+              "start": 114,
+              "url": "https://t.co/XLzWFVGoHS"
+            },
+            {
+              "display_url": "pic.x.com/XLzWFVGoHS",
+              "end": 137,
+              "expanded_url": "https://x.com/_FORAB/status/2106637293234876500/photo/1",
+              "media_key": "3_2106634654677934080",
+              "start": 114,
+              "url": "https://t.co/XLzWFVGoHS"
+            },
+            {
+              "display_url": "pic.x.com/XLzWFVGoHS",
+              "end": 137,
+              "expanded_url": "https://x.com/_FORAB/status/2106637293234876500/photo/1",
+              "media_key": "3_2106634979061227520",
+              "start": 114,
+              "url": "https://t.co/XLzWFVGoHS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106637293234876500",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106634452382490624"
+          },
+          {
+            "media_key": "3_2106634615880597505"
+          },
+          {
+            "media_key": "3_2106634654677934080"
+          },
+          {
+            "media_key": "3_2106634979061227520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 401,
+          "impression_count": 229391,
+          "like_count": 1221,
+          "quote_count": 84,
+          "reply_count": 198,
+          "retweet_count": 93
+        },
+        "reply_settings": "everyone",
+        "text": "纽约时报的记者，最近去了趟币安创始人 CZ 位于阿布扎比的家。\n\n随行摄影师，拍摄了很多之前没有的日常照片，例如躺着办公的 CZ，婴儿房内的装饰，正在开会办公的一姐。另外有一次还是 CZ 亲自开日产 SUV，到酒店接这名记者。 https://t.co/XLzWFVGoHS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 114,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 91,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2106672268692918585",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2106370222764818696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2103,
+          "following_count": 1446,
+          "like_count": 561,
+          "listed_count": 5,
+          "media_count": 940,
+          "tweet_count": 4428
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-26T05:08:44.000Z",
+        "description": "热爱研究、热爱家庭、热爱分享，2016 年入行从业。",
+        "id": "4848269835",
+        "is_identity_verified": true,
+        "location": "🇯🇵 Tokyo , Japan",
+        "most_recent_tweet_id": "2106665427208380448",
+        "name": "AB Kuai.Dong",
+        "pinned_tweet_id": "1910255140734644382",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4848269835/1778770582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1747252669897691136/wS_-7gEt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 146355,
+          "following_count": 673,
+          "like_count": 10682,
+          "listed_count": 2134,
+          "media_count": 4906,
+          "tweet_count": 16686
+        },
+        "url": "",
+        "username": "_FORAB",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

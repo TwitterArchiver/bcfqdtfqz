@@ -1,0 +1,579 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "conversation_id": "2105718424341241992",
+    "created_at": "2026-10-02T13:30:17.000Z",
+    "display_text_range": [
+      10,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T14:30:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106013905063686488"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "555634740",
+          "start": 0,
+          "username": "PhyrexNi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106013905063686488",
+    "in_reply_to_user_id": "555634740",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105718424341241992",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PhyrexNi 你是不是看个片也要从看的类别划分个高低？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "conversation_id": "2105718424341241992",
+        "created_at": "2026-10-02T13:30:17.000Z",
+        "display_text_range": [
+          10,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T14:30:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106013905063686488"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "555634740",
+              "start": 0,
+              "username": "PhyrexNi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106013905063686488",
+        "in_reply_to_user_id": "555634740",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105718424341241992",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PhyrexNi 你是不是看个片也要从看的类别划分个高低？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "555634740",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026367762",
+              "name": "Netflix"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026367762",
+              "name": "Netflix"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196447585004736512",
+              "name": "Entertainment industry"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1397573214239289349",
+              "name": "TV streaming services"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10037284711",
+              "name": "Disney"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10043043106",
+              "name": "Microsoft - OneDrive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10037284711",
+              "name": "Disney"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196447585004736512",
+              "name": "Entertainment industry"
+            }
+          }
+        ],
+        "conversation_id": "2105718424341241992",
+        "created_at": "2026-10-01T17:56:09.000Z",
+        "display_text_range": [
+          0,
+          188
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T18:55:11.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105718181524648116",
+          "2105718353436594515",
+          "2105718424341241992"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/PhyrexNi/statu…",
+              "end": 212,
+              "expanded_url": "https://twitter.com/PhyrexNi/status/2105706810812596517",
+              "start": 189,
+              "url": "https://t.co/pHXmm2hNAz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105718424341241992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "这个世界最远的距离是：\n\n我有 NetFlix，Disney+，Prime 和 Max ，而你只喜欢爱奇艺。\n\n我有 ChatGPT，Grok，Claude 和 Gemini，而你只喜欢豆包。\n\n我有 股票，债券，ETF 和加密货币，而你只喜欢余额宝。\n\n我有 Google Drive、Dropbox、OneDrive 和 iCloud，而你只喜欢微信文件传输助手。\n\n我有 Visa、Mastercard、Apple Pay 和 PayNow，而你只喜欢扫码支付。\n\n我有 Binance、OKX、Bybit 和 Gate ，而你只喜欢钱龙。\n\n我有 Mac、Windows、Linux 和云服务器，而你只喜欢 手机办公。\n\n我有 Steam、PlayStation、Xbox 和 Switch，而你只喜欢 王者荣耀。\n\n我有 Reddit、X、YouTube 和 Twitch ，而你只喜欢公众号。\n\n我有 Google、ChatGPT、Perplexity 和 X，而你只喜欢 百度一下。\n\n我有 WSJ、Bloomberg、Reuters 和 FT，而你只喜欢村口情报站。\n\n我有 1Passworld、Passkey、2FA 和硬件密钥，而你只喜欢手机号后六位。\n\n我有全世界的信息，而你只喜欢算法推荐给你的信息。\n\n我有几十种选择，而你只喜欢抖音。\n\n我有资产配置，而你只喜欢说“这个你不懂”\n\n我有全球市场，而你只喜欢上午九点半。\n\n我有 AI Agent，而你只喜欢复制粘贴。\n\n这个世界最远的距离，大概就是我在选择，而你在习惯。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 263,
+          "impression_count": 66716,
+          "like_count": 423,
+          "quote_count": 12,
+          "reply_count": 100,
+          "retweet_count": 66
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105706810812596517",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个世界最远的距离是：\n\n我有 NetFlix，Disney+，Prime 和 Max ，而你只喜欢爱奇艺。\n\n我有 ChatGPT，Grok，Claude 和 Gemini，而你只喜欢豆包。\n\n我有 股票，债券，ETF 和加密货币，而你只喜欢余额宝。\n\n我有 Google Drive、Dropbox、OneDrive 和 iCloud，而你只喜欢微信文件传输助手。\n\n我有 https://t.co/pHXmm2hNAz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 114,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 91,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2106013905063686488",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2070606905777737839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2101,
+          "following_count": 1444,
+          "like_count": 557,
+          "listed_count": 5,
+          "media_count": 937,
+          "tweet_count": 4392
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-04-17T00:56:17.000Z",
+        "description": "只是个搬砖的，偶尔恰饭\n不奢求，不浪费\n没有群也不收费，所有内容均不构成投资建议\n近3亿用户共同选择Binance：https://t.co/JukzSnoHH5\nCrypto入口OKX就够了：https://t.co/uj2NWBw8x8\n13年+ 全球 TOP3 交易全球资产：https://t.co/OAFVr8fH95\n真实美股+加密资管：https://t.co/3CNkPV0N8u",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Binance.com",
+                "end": 81,
+                "expanded_url": "http://Binance.com",
+                "start": 58,
+                "url": "https://t.co/JukzSnoHH5"
+              },
+              {
+                "display_url": "Okx.com",
+                "end": 120,
+                "expanded_url": "http://Okx.com",
+                "start": 97,
+                "url": "https://t.co/uj2NWBw8x8"
+              },
+              {
+                "display_url": "Gate.com",
+                "end": 164,
+                "expanded_url": "http://Gate.com",
+                "start": 141,
+                "url": "https://t.co/OAFVr8fH95"
+              },
+              {
+                "display_url": "Bit.com",
+                "end": 198,
+                "expanded_url": "http://Bit.com",
+                "start": 175,
+                "url": "https://t.co/3CNkPV0N8u"
+              }
+            ]
+          }
+        },
+        "id": "555634740",
+        "is_identity_verified": false,
+        "location": "4XLABS 辅导全球Web3项目落地华语市场",
+        "most_recent_tweet_id": "2105948238042034393",
+        "name": "Phyrex",
+        "pinned_tweet_id": "2105634667034792090",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/555634740/1784277190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596374669824696320/MGne6qLH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 407258,
+          "following_count": 5661,
+          "like_count": 137004,
+          "listed_count": 5461,
+          "media_count": 18066,
+          "tweet_count": 270476
+        },
+        "url": "",
+        "username": "PhyrexNi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106013587626151936"
+      ]
+    },
+    "author_id": "2018306514549972992",
+    "conversation_id": "2105915821725999531",
+    "created_at": "2026-10-02T13:29:07.000Z",
+    "display_text_range": [
+      27,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T14:29:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106013611533668768"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1144057372769341440",
+          "start": 0,
+          "username": "AkinoNya"
+        },
+        {
+          "end": 26,
+          "id": "1700935161301655552",
+          "start": 10,
+          "username": "qingshixiang258"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BZA5iaG31G",
+          "end": 56,
+          "expanded_url": "https://x.com/bcfqdtfqz/status/2106013611533668768/photo/1",
+          "media_key": "3_2106013587626151936",
+          "start": 33,
+          "url": "https://t.co/BZA5iaG31G"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106013611533668768",
+    "in_reply_to_user_id": "1144057372769341440",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106013587626151936"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105938260233216179",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AkinoNya @qingshixiang258 你好，纠正 https://t.co/BZA5iaG31G"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2340,
+        "media_key": "3_2106013587626151936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HToQMyaaUAA4TQ-.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106013587626151936"
+          ]
+        },
+        "author_id": "2018306514549972992",
+        "conversation_id": "2105915821725999531",
+        "created_at": "2026-10-02T13:29:07.000Z",
+        "display_text_range": [
+          27,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T14:29:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106013611533668768"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1144057372769341440",
+              "start": 0,
+              "username": "AkinoNya"
+            },
+            {
+              "end": 26,
+              "id": "1700935161301655552",
+              "start": 10,
+              "username": "qingshixiang258"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BZA5iaG31G",
+              "end": 56,
+              "expanded_url": "https://x.com/bcfqdtfqz/status/2106013611533668768/photo/1",
+              "media_key": "3_2106013587626151936",
+              "start": 33,
+              "url": "https://t.co/BZA5iaG31G"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106013611533668768",
+        "in_reply_to_user_id": "1144057372769341440",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106013587626151936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105938260233216179",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AkinoNya @qingshixiang258 你好，纠正 https://t.co/BZA5iaG31G"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1144057372769341440",
+        "conversation_id": "2105915821725999531",
+        "created_at": "2026-10-02T08:29:42.000Z",
+        "display_text_range": [
+          17,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T09:29:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105938260233216179"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1700935161301655552",
+              "start": 0,
+              "username": "qingshixiang258"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105938260233216179",
+        "in_reply_to_user_id": "1700935161301655552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 71,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105915821725999531",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qingshixiang258 你推梗图 Bot 蓝 V 炒作狗都是我们赛博乞讨石原女士的学生，，，"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 114,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 91,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2106013611533668768",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2070606905777737839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2101,
+          "following_count": 1444,
+          "like_count": 557,
+          "listed_count": 5,
+          "media_count": 937,
+          "tweet_count": 4391
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-06-27T01:38:28.000Z",
+        "description": "计算机科学你把人害惨了。劝人学 EE(Power)/ME，劝人买沪深 300 第 114514 人。\n并非独立开发，本质是毕业即失业。\nBuilding Termind: https://t.co/6wje2pI3bJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "termind.akinokaede.com",
+                "end": 109,
+                "expanded_url": "https://termind.akinokaede.com",
+                "start": 86,
+                "url": "https://t.co/6wje2pI3bJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "akinokae.de",
+                "end": 23,
+                "expanded_url": "https://akinokae.de",
+                "start": 0,
+                "url": "https://t.co/uNiGTwQcTQ"
+              }
+            ]
+          }
+        },
+        "id": "1144057372769341440",
+        "is_identity_verified": false,
+        "location": "_fw_start + 0x200000",
+        "most_recent_tweet_id": "2105954505066201133",
+        "name": "秋野かえで",
+        "pinned_tweet_id": "2104259846807916923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1144057372769341440/1785952114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085060269676670976/wuTmo_dd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 98,
+          "following_count": 44,
+          "like_count": 93,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 603
+        },
+        "url": "https://t.co/uNiGTwQcTQ",
+        "username": "AkinoNya",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-09-10T18:12:06.000Z",
+        "description": "我做什么都是对的，现在是，未来是，过去也是",
+        "id": "1700935161301655552",
+        "is_identity_verified": false,
+        "location": "风起地",
+        "most_recent_tweet_id": "2105983436557267191",
+        "name": "青石巷🍀🕊️",
+        "pinned_tweet_id": "2050947622861717796",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700935161301655552/1785071301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104658724950540288/io-K0FEe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2011,
+          "following_count": 1666,
+          "like_count": 46878,
+          "listed_count": 7,
+          "media_count": 1445,
+          "tweet_count": 22109
+        },
+        "url": "",
+        "username": "qingshixiang258",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

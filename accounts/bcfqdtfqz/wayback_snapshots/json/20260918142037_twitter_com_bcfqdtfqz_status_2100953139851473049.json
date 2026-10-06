@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "conversation_id": "2100744972677046549",
+    "created_at": "2026-09-18T14:20:37.000Z",
+    "display_text_range": [
+      17,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-18T15:20:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100953139851473049"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1706631970116276224",
+          "start": 0,
+          "username": "young_zhang0401"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100953139851473049",
+    "in_reply_to_user_id": "1706631970116276224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100744972677046549",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@young_zhang0401 你是要润还是要读？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "conversation_id": "2100744972677046549",
+        "created_at": "2026-09-18T14:20:37.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-18T15:20:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100953139851473049"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1706631970116276224",
+              "start": 0,
+              "username": "young_zhang0401"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100953139851473049",
+        "in_reply_to_user_id": "1706631970116276224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100744972677046549",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@young_zhang0401 你是要润还是要读？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1706631970116276224",
+        "conversation_id": "2100744972677046549",
+        "created_at": "2026-09-18T00:33:26.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-18T01:33:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100744972677046549"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2100744972677046549",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8833,
+          "like_count": 98,
+          "quote_count": 0,
+          "reply_count": 38,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "工科考研真的很好吗，真的会有一份好工作吗？又是想创爆这个世界的一天，我真想摆脱东亚人的身份，东亚孩子真的是卷的一生，加上老中特有的人情世故社会，未来看不到一点光🥺🥺，刚上大学那会满眼的光，现在已经看不到光了😓"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 114,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 91,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2100953139851473049",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2070606905777737839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2114,
+          "following_count": 1459,
+          "like_count": 544,
+          "listed_count": 4,
+          "media_count": 928,
+          "tweet_count": 4257
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-26T11:29:21.000Z",
+        "description": "男的，记录自己的生活状态，这里是相对真实的自己，复杂的社会环境唯一真实的内心自留地，愿意和有趣的朋友打交道🤓",
+        "id": "1706631970116276224",
+        "is_identity_verified": false,
+        "location": "宇宙",
+        "most_recent_tweet_id": "2100928725995123021",
+        "name": "young",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1706631970116276224/1782158102",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068727350892888064/c7DY_5DL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43,
+          "following_count": 93,
+          "like_count": 3613,
+          "listed_count": 0,
+          "media_count": 167,
+          "tweet_count": 2937
+        },
+        "url": "",
+        "username": "young_zhang0401",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2100375982263906304"
+      ]
+    },
+    "author_id": "2018306514549972992",
+    "conversation_id": "2100072266193146067",
+    "created_at": "2026-09-17T00:07:13.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-17T01:07:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100375990040199367"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1991045969371361280",
+          "start": 0,
+          "username": "Russell3402"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/17URzfK6u3",
+          "end": 43,
+          "expanded_url": "https://x.com/bcfqdtfqz/status/2100375990040199367/photo/1",
+          "media_key": "3_2100375982263906304",
+          "start": 20,
+          "url": "https://t.co/17URzfK6u3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100375990040199367",
+    "in_reply_to_user_id": "1991045969371361280",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2100375982263906304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100072266193146067",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Russell3402 你俩打一架吧 https://t.co/17URzfK6u3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3212,
+        "media_key": "3_2100375982263906304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSYI092aMAAvyef.jpg",
+        "width": 1079
+      },
+      {
+        "height": 1279,
+        "media_key": "3_2100071760310013952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HST0I6wbkAAV_e7.jpg",
+        "width": 2275
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100375982263906304"
+          ]
+        },
+        "author_id": "2018306514549972992",
+        "conversation_id": "2100072266193146067",
+        "created_at": "2026-09-17T00:07:13.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T01:07:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100375990040199367"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1991045969371361280",
+              "start": 0,
+              "username": "Russell3402"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/17URzfK6u3",
+              "end": 43,
+              "expanded_url": "https://x.com/bcfqdtfqz/status/2100375990040199367/photo/1",
+              "media_key": "3_2100375982263906304",
+              "start": 20,
+              "url": "https://t.co/17URzfK6u3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100375990040199367",
+        "in_reply_to_user_id": "1991045969371361280",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2100375982263906304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100072266193146067",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Russell3402 你俩打一架吧 https://t.co/17URzfK6u3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100071760310013952"
+          ]
+        },
+        "author_id": "1991045969371361280",
+        "conversation_id": "2100072266193146067",
+        "created_at": "2026-09-16T04:00:20.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-16T05:00:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100072266193146067"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qv5dXhMTIx",
+              "end": 153,
+              "expanded_url": "https://x.com/Russell3402/status/2100072266193146067/photo/1",
+              "media_key": "3_2100071760310013952",
+              "start": 130,
+              "url": "https://t.co/qv5dXhMTIx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100072266193146067",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2100071760310013952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我是 Russell，05年，985在读\n\n以前是一个挺典型的小镇做题家，天天埋头学习，从年级倒数一路卷到年级第一，对自己最狠的时候每天只睡4个小时，午饭晚饭吃奥利奥\n\n之前很长一段时间，我对人生的理解都很简单：好好读书，考上好大学，以后的生活应该就会好起来\n\n我很认真地相信过这件事。所以拿到录取通知书的时候，除了高兴，还有一种终于熬出来了的感觉\n\n我以为最难的一段已经过去了。\n\n但进了大学，接踵而来的挑战、痛苦和迷茫反而越来越多\n\n过去至少知道自己为什么努力：题不会就学，分数不够就继续练\n\n到了大学，突然要自己决定往哪走了\n\n我喜欢什么，适合什么，以后靠什么生活，这些问题并没有一个标准答案（那会网上没有那么多关于大学生的认知内容）\n\n我开始发现，自己花了很多年学习怎么完成一个目标，却没有多少机会练习，怎么替自己选一个目标\n\n后来就开始往外走，开始折腾\n\n大学里学C/C++、刷算法题，后来又自学前端，从网页做到应用，尝试把自己的想法做成软件。\n\n2024年到2026年初，前前后后做过5款，3款成功上线，真正跑得不错的只有1款（10万用户量 但是付费比例不高）\n\n这里的每一款产品，我都寄予过厚望，也都花过时间、投入过期待，做的时候，我也从来没觉得自己是在准备一个失败案例\n\n我还做过电商，拉当时很好的朋友一起做，结果大家都把钱亏进去了（一群人没一个懂电商的）\n\n知道生意可能会亏钱，和真的亏掉自己的钱，感受差得很远\n\n尤其是你已经花了很多心思，还是没有得到想要的结果，会忍不住反复问：到底哪里出了问题？还要继续吗？是不是自己根本不适合？\n\n有些弯路走完以后，我也没有立刻想明白\n\n后来，我从写代码、做产品，慢慢做到了增长和企业服务。\n\n现在在做自己的工作室 Syntax Studio，主要帮企业做AI广告视频和营销内容\n\n也接触了不少企业，参与AI应用的落地。真正跟客户聊需求、承担交付以后，才发现，会用AI和能把一件事情负责到底，中间还有很多东西要学。\n\n到今年8月，之前近3个月的AI服务收入大约10万元，自媒体、商单和咨询合计大约3万元\n\n今年4月，我才正式开始认真做这个推特账号，写到现在也快半年了\n\n通过这里认识了很多人，也遇到过贵人的提携。能慢慢做到今天，有自己的摸索和坚持，也有别人给过的信任和机会。我很感谢这些帮助\n\n自己走到现在，很多事情是自己一点点试出来的\n\n有些问题，回头看并不复杂，但在当时，因为不知道该问谁、没有参照，可能就会困住自己很久\n\n我有过这种时候，也知道有人愿意认真听你讲完，再告诉你一点他实际经历过的东西，或者一些建议，会让人踏实很多\n\n我仍旧希望赚很多的钱，但我也不希望，自己只是把分数换成收入，继续等一个足够漂亮的数字，来证明自己的人生终于没问题了。\n\n我已经把这样的期待放在一张985的录取通知书上过一次\n\n往后，我更想知道的是：离开一张现成的考卷，自己究竟能做出什么\n\n能不能把一门生意认真经营下去，能不能做出几样被人需要的东西，也能不能在自己有余力的时候，给别人一点具体的帮助。\n\n希望再过几年，我能拿出更好的成绩\n\n也能遇到一些朋友，说起我们刚认识的时候，他们还在犹豫要不要开始，后来真的把自己的东西做出来了\n\n我会觉得，这个账号做得挺值得\n\n所以，关于AI、做产品、做内容，或者刚开始尝试赚钱、刚刚读大学时遇到的问题，都可以直接私信我\n\n我也是一边读书一边自己摸索，所以很能懂大学生的处境\n\n不用付什么咨询费，真诚交流\n\n我是 Russell\n\n依旧还在摸索中，很高兴认识你！！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 297,
+          "impression_count": 140819,
+          "like_count": 581,
+          "quote_count": 15,
+          "reply_count": 111,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "我是 Russell，05年，985在读\n\n以前是一个挺典型的小镇做题家，天天埋头学习，从年级倒数一路卷到年级第一，对自己最狠的时候每天只睡4个小时，午饭晚饭吃奥利奥\n\n之前很长一段时间，我对人生的理解都很简单：好好读书，考上好大学，以后的生活应该就会好起来 https://t.co/qv5dXhMTIx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 114,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 91,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2100375990040199367",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2070606905777737839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2118,
+          "following_count": 1460,
+          "like_count": 544,
+          "listed_count": 4,
+          "media_count": 928,
+          "tweet_count": 4250
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2008452174083485698/WaDlss-k_bigger.jpg",
+          "description": "KITE AI",
+          "url": "https://twitter.com/GoKiteAI",
+          "user_id": [
+            "1841881477371592704"
+          ]
+        },
+        "created_at": "2025-11-19T07:28:56.000Z",
+        "description": "05年大学生 用AI连续创业\nSyntax Studio | Lucius 增长\nAI-native Creative Studio 帮助产品完成市场表达与商业叙事",
+        "id": "1991045969371361280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2100243684352815184",
+        "name": "Russell",
+        "pinned_tweet_id": "2100072266193146067",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991045969371361280/1774280112",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027629616744304640/7fyIwFFU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9798,
+          "following_count": 251,
+          "like_count": 12375,
+          "listed_count": 30,
+          "media_count": 659,
+          "tweet_count": 6723
+        },
+        "url": "",
+        "username": "Russell3402",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

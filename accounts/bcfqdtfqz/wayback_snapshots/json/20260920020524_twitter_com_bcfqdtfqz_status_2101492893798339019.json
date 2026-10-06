@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "conversation_id": "2101259989939823099",
+    "created_at": "2026-09-20T02:05:24.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-20T03:05:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2101492893798339019"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2089319216205942784",
+          "start": 0,
+          "username": "Blue68mx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2101492893798339019",
+    "in_reply_to_user_id": "2089319216205942784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101259989939823099",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Blue68mx 那就不讨论"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "conversation_id": "2101259989939823099",
+        "created_at": "2026-09-20T02:05:24.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T03:05:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2101492893798339019"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2089319216205942784",
+              "start": 0,
+              "username": "Blue68mx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101492893798339019",
+        "in_reply_to_user_id": "2089319216205942784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101259989939823099",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Blue68mx 那就不讨论"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089319216205942784",
+        "conversation_id": "2101259989939823099",
+        "created_at": "2026-09-19T10:39:55.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-19T11:39:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101259989939823099"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2101259989939823099",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 9643,
+          "like_count": 234,
+          "quote_count": 3,
+          "reply_count": 35,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "我讨厌大学 比高中还讨厌 本来以为可以放弃成绩的枷锁 可还是在这个牢笼里 大家都讨论着成绩和综测 我好难受 我感觉很痛苦呀…呜呜呜呜 我不想这样卷 不想再做和成绩有关的任何事情了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 114,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 91,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2101492893798339019",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2070606905777737839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2115,
+          "following_count": 1460,
+          "like_count": 549,
+          "listed_count": 4,
+          "media_count": 928,
+          "tweet_count": 4301
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T11:53:34.000Z",
+        "description": "不闲聊 把这里当日记",
+        "id": "2089319216205942784",
+        "is_identity_verified": false,
+        "location": "赫尔辛根.莫斯肯",
+        "most_recent_tweet_id": "2101269209053589608",
+        "name": "Blue",
+        "pinned_tweet_id": "2091150723375562836",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089319216205942784/1788240755",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089319897750970369/Me2x88RN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 583,
+          "following_count": 7,
+          "like_count": 3441,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 513
+        },
+        "url": "",
+        "username": "Blue68mx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

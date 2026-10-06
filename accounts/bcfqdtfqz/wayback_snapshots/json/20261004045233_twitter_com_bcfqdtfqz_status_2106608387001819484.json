@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106608354709929985",
+        "3_2106608362230276096",
+        "3_2106608370404974592",
+        "3_2106608380693606400"
+      ]
+    },
+    "author_id": "2018306514549972992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2106608387001819484",
+    "created_at": "2026-10-04T04:52:33.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T05:52:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106608387001819484"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/7ZjDgdz5wH",
+          "end": 88,
+          "expanded_url": "https://x.com/bcfqdtfqz/status/2106608387001819484/photo/1",
+          "media_key": "3_2106608354709929985",
+          "start": 65,
+          "url": "https://t.co/7ZjDgdz5wH"
+        },
+        {
+          "display_url": "pic.x.com/7ZjDgdz5wH",
+          "end": 88,
+          "expanded_url": "https://x.com/bcfqdtfqz/status/2106608387001819484/photo/1",
+          "media_key": "3_2106608362230276096",
+          "start": 65,
+          "url": "https://t.co/7ZjDgdz5wH"
+        },
+        {
+          "display_url": "pic.x.com/7ZjDgdz5wH",
+          "end": 88,
+          "expanded_url": "https://x.com/bcfqdtfqz/status/2106608387001819484/photo/1",
+          "media_key": "3_2106608370404974592",
+          "start": 65,
+          "url": "https://t.co/7ZjDgdz5wH"
+        },
+        {
+          "display_url": "pic.x.com/7ZjDgdz5wH",
+          "end": 88,
+          "expanded_url": "https://x.com/bcfqdtfqz/status/2106608387001819484/photo/1",
+          "media_key": "3_2106608380693606400",
+          "start": 65,
+          "url": "https://t.co/7ZjDgdz5wH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106608387001819484",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106608354709929985"
+      },
+      {
+        "media_key": "3_2106608362230276096"
+      },
+      {
+        "media_key": "3_2106608370404974592"
+      },
+      {
+        "media_key": "3_2106608380693606400"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "有一说一我差不多基本上都在用suzume表情包疯狂回人\n\n甚至因为我还带了点收集癖，不知不觉就把这个绿猫表情包基本收集全了。。。 https://t.co/7ZjDgdz5wH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1020,
+        "media_key": "3_2106608354709929985",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTwtIydbAAE5tkf.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1086,
+        "media_key": "3_2106608362230276096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTwtJOeaYAA3m8g.jpg",
+        "width": 1080
+      },
+      {
+        "height": 746,
+        "media_key": "3_2106608370404974592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTwtJs7aYAA4FJo.jpg",
+        "width": 1080
+      },
+      {
+        "height": 770,
+        "media_key": "3_2106608380693606400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTwtKTQacAA1ymb.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106608354709929985",
+            "3_2106608362230276096",
+            "3_2106608370404974592",
+            "3_2106608380693606400"
+          ]
+        },
+        "author_id": "2018306514549972992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106608387001819484",
+        "created_at": "2026-10-04T04:52:33.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T05:52:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106608387001819484"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7ZjDgdz5wH",
+              "end": 88,
+              "expanded_url": "https://x.com/bcfqdtfqz/status/2106608387001819484/photo/1",
+              "media_key": "3_2106608354709929985",
+              "start": 65,
+              "url": "https://t.co/7ZjDgdz5wH"
+            },
+            {
+              "display_url": "pic.x.com/7ZjDgdz5wH",
+              "end": 88,
+              "expanded_url": "https://x.com/bcfqdtfqz/status/2106608387001819484/photo/1",
+              "media_key": "3_2106608362230276096",
+              "start": 65,
+              "url": "https://t.co/7ZjDgdz5wH"
+            },
+            {
+              "display_url": "pic.x.com/7ZjDgdz5wH",
+              "end": 88,
+              "expanded_url": "https://x.com/bcfqdtfqz/status/2106608387001819484/photo/1",
+              "media_key": "3_2106608370404974592",
+              "start": 65,
+              "url": "https://t.co/7ZjDgdz5wH"
+            },
+            {
+              "display_url": "pic.x.com/7ZjDgdz5wH",
+              "end": 88,
+              "expanded_url": "https://x.com/bcfqdtfqz/status/2106608387001819484/photo/1",
+              "media_key": "3_2106608380693606400",
+              "start": 65,
+              "url": "https://t.co/7ZjDgdz5wH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106608387001819484",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106608354709929985"
+          },
+          {
+            "media_key": "3_2106608362230276096"
+          },
+          {
+            "media_key": "3_2106608370404974592"
+          },
+          {
+            "media_key": "3_2106608380693606400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有一说一我差不多基本上都在用suzume表情包疯狂回人\n\n甚至因为我还带了点收集癖，不知不觉就把这个绿猫表情包基本收集全了。。。 https://t.co/7ZjDgdz5wH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 114,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 91,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2106608387001819484",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2106370222764818696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2103,
+          "following_count": 1446,
+          "like_count": 560,
+          "listed_count": 5,
+          "media_count": 940,
+          "tweet_count": 4423
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
