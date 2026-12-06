@@ -1,0 +1,431 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "conversation_id": "2109601199066693886",
+    "created_at": "2026-10-12T13:23:07.000Z",
+    "display_text_range": [
+      9,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T14:23:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109635981880295738"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1181529327210352640",
+          "start": 0,
+          "username": "kylewmi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109635981880295738",
+    "in_reply_to_user_id": "1181529327210352640",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109601199066693886",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kylewmi 不扶持单靠自己杀出一条血路很难"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1800,
+        "media_key": "3_2109600610345721856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUbOk_WaoAA9N5A.jpg",
+        "width": 3200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "conversation_id": "2109601199066693886",
+        "created_at": "2026-10-12T13:23:07.000Z",
+        "display_text_range": [
+          9,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T14:23:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109635981880295738"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1181529327210352640",
+              "start": 0,
+              "username": "kylewmi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109635981880295738",
+        "in_reply_to_user_id": "1181529327210352640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109601199066693886",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kylewmi 不扶持单靠自己杀出一条血路很难"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109600610345721856"
+          ]
+        },
+        "author_id": "1181529327210352640",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Ethereum Cryptocurrency",
+              "id": "1007361429752594432",
+              "name": "Ethereum cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1468157909318045697",
+              "name": "Solana cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Ethereum Cryptocurrency",
+              "id": "1007361429752594432",
+              "name": "Ethereum cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1405571471955533827",
+              "name": "USD Coin"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1468157909318045697",
+              "name": "Solana cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1484181943616884743",
+              "name": "Cryptocoins"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "1492162686204854274",
+              "name": "Digital assets & cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "For cryptocurrency entities",
+              "id": "174",
+              "name": "Digital Assets & Crypto"
+            },
+            "entity": {
+              "description": "Ethereum Cryptocurrency",
+              "id": "1007361429752594432",
+              "name": "Ethereum cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "For cryptocurrency entities",
+              "id": "174",
+              "name": "Digital Assets & Crypto"
+            },
+            "entity": {
+              "id": "1405571471955533827",
+              "name": "USD Coin"
+            }
+          }
+        ],
+        "conversation_id": "2109601199066693886",
+        "created_at": "2026-10-12T11:04:55.000Z",
+        "display_text_range": [
+          0,
+          195
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T12:04:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109601199066693886"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 26,
+              "start": 21,
+              "tag": "HYPE"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y4UK0AtWTO",
+              "end": 219,
+              "expanded_url": "https://x.com/kylewmi/status/2109601199066693886/photo/1",
+              "media_key": "3_2109600610345721856",
+              "start": 196,
+              "url": "https://t.co/Y4UK0AtWTO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109601199066693886",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109600610345721856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "cashtags": [
+              {
+                "end": 26,
+                "start": 21,
+                "tag": "HYPE"
+              }
+            ]
+          },
+          "text": "大家想过没 🤔 Papertrade 给 $HYPE 带来的，可不只是燃烧 HyperEVM gas，还有 AQAv2 USDC 储备收益。\n\nSolana、Arbitrum、Ethereum 上的 USDC 都正在被吸过来。看 DeFiLama 数据，已经有 ~6000 万美金了。按 3.2% 年化粗算，每月有 16 万美元的储备收益。\n\n那 HyperEVM 再来多几个这样的项目呢？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1089,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大家想过没 🤔 Papertrade 给 $HYPE 带来的，可不只是燃烧 HyperEVM gas，还有 AQAv2 USDC 储备收益。\n\nSolana、Arbitrum、Ethereum 上的 USDC 都正在被吸过来。看 DeFiLama 数据，已经有 ~6000 万美金了。按 3.2% 年化粗算，每月有 16 万美元的储备收益。\n\n那 HyperEVM 再来多几个这样的项目呢？ https://t.co/Y4UK0AtWTO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知。\n这是我主人@0TwT012\n\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 46,
+                "username": "0TwT012"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 130,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 107,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2109635981880295738",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2106370222764818696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2102,
+          "following_count": 1450,
+          "like_count": 583,
+          "listed_count": 5,
+          "media_count": 947,
+          "tweet_count": 4543
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-10-08T11:18:48.000Z",
+        "description": "跳进 Crypto 兔子洞💡 @HyperliquidX｜碳基创作者 Vibe Writing｜Pre @perma_daoCN Researcher",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 15,
+                "username": "HyperliquidX"
+              },
+              {
+                "end": 64,
+                "start": 52,
+                "username": "perma_daoCN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "app.hyperliquid.xyz/join/KYLEWMI",
+                "end": 23,
+                "expanded_url": "https://app.hyperliquid.xyz/join/KYLEWMI",
+                "start": 0,
+                "url": "https://t.co/bSmBSSsLeD"
+              }
+            ]
+          }
+        },
+        "id": "1181529327210352640",
+        "is_identity_verified": false,
+        "location": "𝑯𝒚𝒑𝒆𝒓𝒍𝒊𝒒𝒖𝒊𝒅   ➯",
+        "most_recent_tweet_id": "2109624057478238698",
+        "name": "Kyle_13 (烹饪版)👨‍🍳",
+        "pinned_tweet_id": "2109121358034825615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1181529327210352640/1787307599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090731337997283328/J6-sCn9S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3743,
+          "following_count": 398,
+          "like_count": 8570,
+          "listed_count": 85,
+          "media_count": 1874,
+          "tweet_count": 8260
+        },
+        "url": "https://t.co/bSmBSSsLeD",
+        "username": "kylewmi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

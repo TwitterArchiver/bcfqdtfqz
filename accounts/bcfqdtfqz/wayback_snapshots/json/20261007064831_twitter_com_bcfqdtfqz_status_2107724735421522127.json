@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "conversation_id": "2107469666541281681",
+    "created_at": "2026-10-07T06:48:31.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T07:48:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107724735421522127"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2042095951897358338",
+          "start": 0,
+          "username": "teacher_cao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107724735421522127",
+    "in_reply_to_user_id": "2042095951897358338",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107469666541281681",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@teacher_cao 左边穿的少"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 759,
+        "media_key": "3_2107469654423896065",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT88fB7aAAEhxJO.jpg",
+        "width": 544
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2107469654403010560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT88fB2bUAAQICj.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "conversation_id": "2107469666541281681",
+        "created_at": "2026-10-07T06:48:31.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T07:48:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107724735421522127"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2042095951897358338",
+              "start": 0,
+              "username": "teacher_cao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107724735421522127",
+        "in_reply_to_user_id": "2042095951897358338",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107469666541281681",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@teacher_cao 左边穿的少"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107469654423896065",
+            "3_2107469654403010560"
+          ]
+        },
+        "author_id": "2042095951897358338",
+        "conversation_id": "2107469666541281681",
+        "created_at": "2026-10-06T13:54:58.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T14:54:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107469666541281681"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XxCZUwCtEm",
+              "end": 46,
+              "expanded_url": "https://x.com/teacher_cao/status/2107469666541281681/photo/1",
+              "media_key": "3_2107469654423896065",
+              "start": 23,
+              "url": "https://t.co/XxCZUwCtEm"
+            },
+            {
+              "display_url": "pic.x.com/XxCZUwCtEm",
+              "end": 46,
+              "expanded_url": "https://x.com/teacher_cao/status/2107469666541281681/photo/1",
+              "media_key": "3_2107469654403010560",
+              "start": 23,
+              "url": "https://t.co/XxCZUwCtEm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107469666541281681",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107469654423896065"
+          },
+          {
+            "media_key": "3_2107469654403010560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 37106,
+          "like_count": 85,
+          "quote_count": 1,
+          "reply_count": 63,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "同样是合影，你发现star和cz的区别了吗？ https://t.co/XxCZUwCtEm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 114,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 91,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2107724735421522127",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2106370222764818696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2100,
+          "following_count": 1446,
+          "like_count": 567,
+          "listed_count": 5,
+          "media_count": 944,
+          "tweet_count": 4475
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1787035835566899201/v6TSd2dN_bigger.jpg",
+          "description": "DeBox",
+          "url": "https://twitter.com/DeBox_Social",
+          "user_id": [
+            "1512316683674742788"
+          ]
+        },
+        "created_at": "2026-04-09T04:24:11.000Z",
+        "description": "Web3 | AI科技 | 热衷玩梗 | 新手奶爸\n小草打狗社区：https://t.co/AWXaIGnOhG",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+Awg7-4q3QVdjM…",
+                "end": 56,
+                "expanded_url": "https://t.me/+Awg7-4q3QVdjMDZl",
+                "start": 33,
+                "url": "https://t.co/AWXaIGnOhG"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/teachercaox",
+                "end": 23,
+                "expanded_url": "https://t.me/teachercaox",
+                "start": 0,
+                "url": "https://t.co/k8Ndxhd1Bz"
+              }
+            ]
+          }
+        },
+        "id": "2042095951897358338",
+        "is_identity_verified": true,
+        "location": "商务联系",
+        "most_recent_tweet_id": "2107566194169675977",
+        "name": "王小草",
+        "pinned_tweet_id": "2063159208271663556",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2042095951897358338/1781213931",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064490491832619010/hegWxJXT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5802,
+          "following_count": 1713,
+          "like_count": 15679,
+          "listed_count": 15,
+          "media_count": 933,
+          "tweet_count": 14607
+        },
+        "url": "https://t.co/k8Ndxhd1Bz",
+        "username": "teacher_cao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

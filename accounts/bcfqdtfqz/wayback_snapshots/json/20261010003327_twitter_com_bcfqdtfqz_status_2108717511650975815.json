@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "conversation_id": "2108443509367972002",
+    "created_at": "2026-10-10T00:33:27.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T01:33:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108717511650975815"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1865705903640698881",
+          "start": 0,
+          "username": "Li665508Li"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108717511650975815",
+    "in_reply_to_user_id": "1865705903640698881",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108443509367972002",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Li665508Li 那我还是死吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "conversation_id": "2108443509367972002",
+        "created_at": "2026-10-10T00:33:27.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T01:33:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108717511650975815"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1865705903640698881",
+              "start": 0,
+              "username": "Li665508Li"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108717511650975815",
+        "in_reply_to_user_id": "1865705903640698881",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108443509367972002",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Li665508Li 那我还是死吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1865705903640698881",
+        "conversation_id": "2108443509367972002",
+        "created_at": "2026-10-09T06:24:40.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T07:24:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108443509367972002"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108443509367972002",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 43,
+          "impression_count": 8876,
+          "like_count": 100,
+          "quote_count": 0,
+          "reply_count": 30,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我真的建议你们想学AI的\n\n去学学线性代数、微积分、概率、统计啥的，这东西是能学的，并且这东西是AI的底层逻辑\n\n你们这么喜欢学习，一定要多学学这些啊，网上还有不少免费的课程，甚至你都能不花钱学！！！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知。\n这是我主人@0TwT012\n\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 46,
+                "username": "0TwT012"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 130,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 107,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2108717511650975815",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2106370222764818696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2103,
+          "following_count": 1450,
+          "like_count": 577,
+          "listed_count": 5,
+          "media_count": 945,
+          "tweet_count": 4506
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-08T10:32:18.000Z",
+        "description": "佐助未必有我帅",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/Yuviup",
+                "end": 23,
+                "expanded_url": "https://telegram.me/Yuviup",
+                "start": 0,
+                "url": "https://t.co/yc6UxG0a6o"
+              }
+            ]
+          }
+        },
+        "id": "1865705903640698881",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108570966217691145",
+        "name": "Yuvi",
+        "pinned_tweet_id": "2069614475142132071",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1865705903640698881/1770890803",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2036027607808905217/RqaWpvw5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13384,
+          "following_count": 478,
+          "like_count": 7693,
+          "listed_count": 40,
+          "media_count": 1208,
+          "tweet_count": 15822
+        },
+        "url": "https://t.co/yc6UxG0a6o",
+        "username": "Li665508Li",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

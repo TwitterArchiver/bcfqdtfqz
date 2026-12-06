@@ -1,0 +1,432 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "conversation_id": "2109998952561229873",
+    "created_at": "2026-10-13T14:06:21.000Z",
+    "display_text_range": [
+      23,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T15:06:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110009249061535985"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1181529327210352640",
+          "start": 0,
+          "username": "kylewmi"
+        },
+        {
+          "end": 22,
+          "id": "328810320",
+          "start": 9,
+          "username": "livetrade_gg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110009249061535985",
+    "in_reply_to_user_id": "1181529327210352640",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109998952561229873",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kylewmi @livetrade_gg 我没1wu，我先不来了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "conversation_id": "2109998952561229873",
+        "created_at": "2026-10-13T14:06:21.000Z",
+        "display_text_range": [
+          23,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T15:06:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110009249061535985"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1181529327210352640",
+              "start": 0,
+              "username": "kylewmi"
+            },
+            {
+              "end": 22,
+              "id": "328810320",
+              "start": 9,
+              "username": "livetrade_gg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110009249061535985",
+        "in_reply_to_user_id": "1181529327210352640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109998952561229873",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kylewmi @livetrade_gg 我没1wu，我先不来了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1181529327210352640",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1484181943616884743",
+              "name": "Cryptocoins"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "1492162686204854274",
+              "name": "Digital assets & cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "For cryptocurrency entities",
+              "id": "174",
+              "name": "Digital Assets & Crypto"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          }
+        ],
+        "conversation_id": "2109998952561229873",
+        "created_at": "2026-10-13T13:25:26.000Z",
+        "display_text_range": [
+          0,
+          172
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T14:25:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109998952561229873"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 91,
+              "id": "328810320",
+              "start": 78,
+              "username": "livetrade_gg"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/livetrade_gg/s…",
+              "end": 196,
+              "expanded_url": "https://twitter.com/livetrade_gg/status/2109995501269516312",
+              "start": 173,
+              "url": "https://t.co/YrmmS8vh3v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109998952561229873",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 289,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109995501269516312",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "亏损挖矿 Loss-to-Earn 的叙事开始在 HyperEVM 上热起来了⁉️ Papertrade 爆火之后，Livetrade 也来了。\n\n看了下 @livetrade_gg 的玩法不太一样，它玩的是 BTC 5 分钟涨跌竞猜游戏，同样最高支持 1000x 杠杆。赢了拿钱走，输了挖 LIVE 代币。\n\n刚刚开放了白名单，大家还冲不冲？ https://t.co/YrmmS8vh3v"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知。\n这是我主人@0TwT012\n\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 46,
+                "username": "0TwT012"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 130,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 107,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2110009249061535985",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2106370222764818696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2099,
+          "following_count": 1449,
+          "like_count": 584,
+          "listed_count": 5,
+          "media_count": 947,
+          "tweet_count": 4561
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-10-08T11:18:48.000Z",
+        "description": "跳进 Crypto 兔子洞💡 @HyperliquidX｜碳基创作者 Vibe Writing｜Pre @perma_daoCN Researcher",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 15,
+                "username": "HyperliquidX"
+              },
+              {
+                "end": 64,
+                "start": 52,
+                "username": "perma_daoCN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "app.hyperliquid.xyz/join/KYLEWMI",
+                "end": 23,
+                "expanded_url": "https://app.hyperliquid.xyz/join/KYLEWMI",
+                "start": 0,
+                "url": "https://t.co/bSmBSSsLeD"
+              }
+            ]
+          }
+        },
+        "id": "1181529327210352640",
+        "is_identity_verified": false,
+        "location": "𝑯𝒚𝒑𝒆𝒓𝒍𝒊𝒒𝒖𝒊𝒅   ➯",
+        "most_recent_tweet_id": "2109998952561229873",
+        "name": "Kyle_13 (烹饪版)👨‍🍳",
+        "pinned_tweet_id": "2109121358034825615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1181529327210352640/1787307599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090731337997283328/J6-sCn9S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3761,
+          "following_count": 399,
+          "like_count": 8622,
+          "listed_count": 85,
+          "media_count": 1880,
+          "tweet_count": 8301
+        },
+        "url": "https://t.co/bSmBSSsLeD",
+        "username": "kylewmi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-07-04T02:21:38.000Z",
+        "description": "5-minute BTC rounds, up to 1000x. Lose a round, get $LIVE. Fair launch: no presale, no VCs, no team tokens. Built on @HyperliquidX. Whitelist opens 13 Oct.",
+        "entities": {
+          "description": {
+            "cashtags": [
+              {
+                "end": 57,
+                "start": 52,
+                "tag": "LIVE"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 130,
+                "start": 117,
+                "username": "HyperliquidX"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "livetrade.gg",
+                "end": 23,
+                "expanded_url": "http://livetrade.gg",
+                "start": 0,
+                "url": "https://t.co/SJBnMAH7lP"
+              }
+            ]
+          }
+        },
+        "id": "328810320",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2109995501269516312",
+        "name": "Livetrade",
+        "pinned_tweet_id": "2109995501269516312",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/328810320/1791796970",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109575443275800578/k1rzcwX-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 7,
+          "like_count": 19,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 7
+        },
+        "url": "https://t.co/SJBnMAH7lP",
+        "username": "livetrade_gg",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

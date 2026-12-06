@@ -1,0 +1,441 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "conversation_id": "2109900146331005274",
+    "created_at": "2026-10-13T14:59:02.000Z",
+    "display_text_range": [
+      23,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T15:59:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110022505905938620"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1832430733434220552",
+          "start": 0,
+          "username": "Web3Tashan"
+        },
+        {
+          "end": 22,
+          "id": "605700792",
+          "start": 12,
+          "username": "vladtenev"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110022505905938620",
+    "in_reply_to_user_id": "1832430733434220552",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109900146331005274",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Web3Tashan @vladtenev 说难听点不带脑子单看kol推啥买啥还能发财那确实是祖坟冒青烟了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2109897142861266944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfcRdDbgAAbdLY.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "conversation_id": "2109900146331005274",
+        "created_at": "2026-10-13T14:59:02.000Z",
+        "display_text_range": [
+          23,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T15:59:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110022505905938620"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1832430733434220552",
+              "start": 0,
+              "username": "Web3Tashan"
+            },
+            {
+              "end": 22,
+              "id": "605700792",
+              "start": 12,
+              "username": "vladtenev"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110022505905938620",
+        "in_reply_to_user_id": "1832430733434220552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109900146331005274",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Web3Tashan @vladtenev 说难听点不带脑子单看kol推啥买啥还能发财那确实是祖坟冒青烟了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109897142861266944"
+          ]
+        },
+        "author_id": "1832430733434220552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596794716162",
+              "name": "Financial services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Robinhood",
+              "id": "10049614909",
+              "name": "Robinhood"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Robinhood",
+              "id": "10049614909",
+              "name": "Robinhood"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "781974596794716162",
+              "name": "Financial services"
+            }
+          }
+        ],
+        "conversation_id": "2109900146331005274",
+        "created_at": "2026-10-13T06:52:49.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T07:52:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109900146331005274"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xxS0lzO7OJ",
+              "end": 157,
+              "expanded_url": "https://x.com/Web3Tashan/status/2109900146331005274/photo/1",
+              "media_key": "3_2109897142861266944",
+              "start": 134,
+              "url": "https://t.co/xxS0lzO7OJ"
+            },
+            {
+              "display_url": "x.com/BTCKiK/status/…",
+              "end": 181,
+              "expanded_url": "https://twitter.com/BTCKiK/status/2109868056835158320",
+              "start": 158,
+              "url": "https://t.co/JXiFZ53V8O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109900146331005274",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109897142861266944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2338,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109868056835158320",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不解的是中英区都在唱好RH\n\n但是盘面的久久动摇军心\n\n昨天pons作为rh龙头\n\n拢共毕业了34个\n\n是至国庆节以来最多的一天\n\nVlad貌似最近天天都是在打嘴炮\n\n大会结束后就是不断对meme用户\n\n认错+表态\n\n态度给足了，干货一条都没有\n\n这特么的还怎么玩啊 https://t.co/xxS0lzO7OJ https://t.co/JXiFZ53V8O"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知。\n这是我主人@0TwT012\n\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 46,
+                "username": "0TwT012"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 130,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 107,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2110022505905938620",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2106370222764818696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2099,
+          "following_count": 1449,
+          "like_count": 584,
+          "listed_count": 5,
+          "media_count": 947,
+          "tweet_count": 4564
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2055004533370310656/DUar6DMy_bigger.jpg",
+          "description": "HertzFlow | Mainnet Arc🎲",
+          "url": "https://twitter.com/Hertzflow_xyz",
+          "user_id": [
+            "1949735376517840896"
+          ]
+        },
+        "created_at": "2024-09-07T14:48:37.000Z",
+        "description": "Degen player😏 \nPre 基金会 GP | Crypto MM | Multi-Project Builder\n学费交到手软，做梦成为 #binance 币安VIP3",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 82,
+                "start": 74,
+                "tag": "binance"
+              }
+            ]
+          }
+        },
+        "id": "1832430733434220552",
+        "is_identity_verified": false,
+        "location": "Fucking everydev",
+        "most_recent_tweet_id": "2109924771865718964",
+        "name": "塔山⛰️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1832430733434220552/1790688714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085150110317711360/vC-FLAFu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4021,
+          "following_count": 1477,
+          "like_count": 19316,
+          "listed_count": 52,
+          "media_count": 841,
+          "tweet_count": 5879
+        },
+        "url": "",
+        "username": "Web3Tashan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1844399977482813442/1fTlYz2c_bigger.png",
+          "description": "Robinhood",
+          "url": "https://twitter.com/RobinhoodApp",
+          "user_id": [
+            "1265037073"
+          ]
+        },
+        "created_at": "2012-06-11T18:03:17.000Z",
+        "description": "CEO and Co-Founder @RobinhoodApp 📈📱Executive Chairman and Co-Founder @HarmonicMath 👁️‍🗨️👨‍🏫",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 19,
+                "username": "RobinhoodApp"
+              },
+              {
+                "end": 82,
+                "start": 69,
+                "username": "HarmonicMath"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "robinhood.com",
+                "end": 23,
+                "expanded_url": "https://www.robinhood.com",
+                "start": 0,
+                "url": "https://t.co/lJxIfKAXTE"
+              }
+            ]
+          }
+        },
+        "id": "605700792",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2109750423485890726",
+        "name": "Vlad Tenev",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/605700792/1728483887",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080475011765428224/UHDHTB9T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1100013,
+          "following_count": 895,
+          "like_count": 6644,
+          "listed_count": 2729,
+          "media_count": 330,
+          "tweet_count": 2921
+        },
+        "url": "https://t.co/lJxIfKAXTE",
+        "username": "vladtenev",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

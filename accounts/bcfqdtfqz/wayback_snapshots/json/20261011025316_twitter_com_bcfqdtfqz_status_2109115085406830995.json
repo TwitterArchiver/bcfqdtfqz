@@ -1,0 +1,394 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2018306514549972992",
+    "conversation_id": "2109109907119366397",
+    "created_at": "2026-10-11T02:53:16.000Z",
+    "display_text_range": [
+      31,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T03:53:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109115085406830995"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1872118383652798464",
+          "start": 0,
+          "username": "dongdongRobin"
+        },
+        {
+          "end": 30,
+          "id": "1526686213402464256",
+          "start": 15,
+          "username": "papertrade_xyz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109115085406830995",
+    "in_reply_to_user_id": "1872118383652798464",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109109907119366397",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dongdongRobin @papertrade_xyz 久留美风格"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 39006,
+        "height": 1664,
+        "media_key": "13_2109107722658742272",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109107722658742272/img/9y96z9rdTJZhRFqB.jpg",
+        "public_metrics": {
+          "view_count": 21
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109107722658742272/vid/avc1/476x270/fOjlvEIJm_HNqyF1.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109107722658742272/vid/avc1/1272x720/EXGYtsGtQj5Gf6hZ.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109107722658742272/vid/avc1/2940x1664/f-aXuj15HKf8f70P.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109107722658742272/vid/avc1/1908x1080/QWuqfaT3t5huWjyA.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109107722658742272/vid/avc1/636x360/l1E7_hL9H3v7QGan.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109107722658742272/pl/UxSo9Z6_td2aSkqx.m3u8"
+          }
+        ],
+        "width": 2940
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2018306514549972992",
+        "conversation_id": "2109109907119366397",
+        "created_at": "2026-10-11T02:53:16.000Z",
+        "display_text_range": [
+          31,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T03:53:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109115085406830995"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1872118383652798464",
+              "start": 0,
+              "username": "dongdongRobin"
+            },
+            {
+              "end": 30,
+              "id": "1526686213402464256",
+              "start": 15,
+              "username": "papertrade_xyz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109115085406830995",
+        "in_reply_to_user_id": "1872118383652798464",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109109907119366397",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dongdongRobin @papertrade_xyz 久留美风格"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109107722658742272"
+          ]
+        },
+        "author_id": "1872118383652798464",
+        "conversation_id": "2109109907119366397",
+        "created_at": "2026-10-11T02:32:41.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T03:32:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109109907119366397"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1526686213402464256",
+              "start": 1,
+              "username": "papertrade_xyz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jOAguXRpqB",
+              "end": 93,
+              "expanded_url": "https://x.com/dongdongRobin/status/2109109907119366397/video/1",
+              "media_key": "13_2109107722658742272",
+              "start": 70,
+              "url": "https://t.co/jOAguXRpqB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109109907119366397",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109107722658742272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 161,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": ".@papertrade_xyz 还 tm 有可爱模式\n小号梭哈 10u 1000x 展示下 UwU mode 😂\ny1s1 确实卡哇伊哈 https://t.co/jOAguXRpqB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-02T12:52:42.000Z",
+        "description": "番茄碎碎念/生活账号/，梦到哪句发哪句\n年龄未知，性别未知，身高未知，体重未知。\n这是我主人@0TwT012\n\n所有有关股票的内容都是我打飞机时候想出来的，不具有任何投资建议，仅为鬼脑意淫。\n🚪1988\n\n提问箱：https://t.co/FO8N22BQv9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 46,
+                "username": "0TwT012"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/__fanqie__",
+                "end": 130,
+                "expanded_url": "https://ngl.link/__fanqie__",
+                "start": 107,
+                "url": "https://t.co/FO8N22BQv9"
+              }
+            ]
+          }
+        },
+        "id": "2018306514549972992",
+        "is_identity_verified": false,
+        "location": "锅里，和蛋在一起",
+        "most_recent_tweet_id": "2109115085406830995",
+        "name": "直到大地变成一颗番茄🍅",
+        "pinned_tweet_id": "2106370222764818696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018306514549972992/1770037965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042802131133173761/SaeBlg0N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2105,
+          "following_count": 1450,
+          "like_count": 580,
+          "listed_count": 5,
+          "media_count": 947,
+          "tweet_count": 4519
+        },
+        "url": "",
+        "username": "bcfqdtfqz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2029270215716982784/k9vVjHW4_bigger.jpg",
+          "description": "Nova Markets",
+          "url": "https://twitter.com/novadotmarkets",
+          "user_id": [
+            "2017207732676292609"
+          ]
+        },
+        "created_at": "2024-12-26T03:13:10.000Z",
+        "description": "Hyperliquid 疯人院院长☝️\n疯人院 tg 群 ➡️ https://t.co/ZdFMWwjdyy\ncooking @hleco_cn @hl_madhouse 🧑‍🍳\n必须想象西西弗斯是幸福的🍻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 64,
+                "username": "hleco_cn"
+              },
+              {
+                "end": 86,
+                "start": 74,
+                "username": "hl_madhouse"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/HyperliquidMad…",
+                "end": 55,
+                "expanded_url": "http://t.me/HyperliquidMadhouse",
+                "start": 32,
+                "url": "https://t.co/ZdFMWwjdyy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bounce.tech/trade?ref=robin",
+                "end": 23,
+                "expanded_url": "http://bounce.tech/trade?ref=robin",
+                "start": 0,
+                "url": "https://t.co/69271En2gf"
+              }
+            ]
+          }
+        },
+        "id": "1872118383652798464",
+        "is_identity_verified": false,
+        "location": "HyperEVM",
+        "most_recent_tweet_id": "2109114373252002077",
+        "name": "东东弗斯 (hype/瘋人院長)^👺",
+        "pinned_tweet_id": "2107082242250117311",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1872118383652798464/1788051645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104063845606244352/jIjUGO7T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5221,
+          "following_count": 1969,
+          "like_count": 25245,
+          "listed_count": 78,
+          "media_count": 1197,
+          "tweet_count": 9694
+        },
+        "url": "https://t.co/69271En2gf",
+        "username": "dongdongRobin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-17T22:09:01.000Z",
+        "description": "trade with up to 1000x leverage and 0 slippage, on the first fair launched fully onchain perpetual exchange\n\nbuilt on hyperliquid",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "papertrade.xyz",
+                "end": 23,
+                "expanded_url": "http://papertrade.xyz",
+                "start": 0,
+                "url": "https://t.co/AdIx336QsD"
+              }
+            ]
+          }
+        },
+        "id": "1526686213402464256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109040021177250267",
+        "name": "papertrade.xyz",
+        "pinned_tweet_id": "2108852108766437759",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1526686213402464256/1778617266",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054295817138413568/5Bv3zByl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41950,
+          "following_count": 3,
+          "like_count": 179,
+          "listed_count": 137,
+          "media_count": 43,
+          "tweet_count": 57
+        },
+        "url": "https://t.co/AdIx336QsD",
+        "username": "papertrade_xyz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
